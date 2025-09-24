@@ -25,10 +25,25 @@ body {
   padding: 20px;
 
   border: 10px solid blue;
-  box-shadow: 10px 10px 10px rgb(158, 158, 209);
+  box-shadow: 10px 10px 10px rgb(98, 98, 201);
   border-radius: 20px;
 }
 
 img {
   width: 300px;
+}
+
+@media screen and (max-width: 768px) {
+  .main {
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+
+    width: 300px;
+  }
+
+  img {
+    width: 200px;
+  }
 }
